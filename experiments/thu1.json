@@ -1,0 +1,12 @@
+{
+  "note": "Them 200 anh mo phong ngau nhien vao 30 anh that de so voi muc 100 anh cua thu2.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

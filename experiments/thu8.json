@@ -1,0 +1,19 @@
+{
+  "note": "Tu thu7, mo khoa toan bo backbone (freeze=0) de tang kha nang thich nghi dac trung anh duong pho that.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.5
+  },
+  "offline": {},
+  "iterations": 800,
+  "imgsz": 640,
+  "freeze": 0
+}

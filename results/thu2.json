@@ -1,0 +1,79 @@
+{
+  "name": "thu2",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Giam luong anh mo phong tu 200 xuong 100 de giam anh huong mien gia lap len anh that.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 82,
+  "labels": "ecca0e6d30cf",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 31,
+        "tp": 8,
+        "fp": 5,
+        "ap50": 41.2,
+        "recall": 25.8,
+        "precision": 61.5
+      },
+      "car": {
+        "support": 106,
+        "tp": 66,
+        "fp": 12,
+        "ap50": 68.9,
+        "recall": 62.3,
+        "precision": 84.6
+      },
+      "all": {
+        "support": 137,
+        "tp": 74,
+        "fp": 17,
+        "ap50": 55.1,
+        "recall": 54.0,
+        "precision": 81.3
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 0,
+        "ap50": 99.9,
+        "recall": 96.2,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}

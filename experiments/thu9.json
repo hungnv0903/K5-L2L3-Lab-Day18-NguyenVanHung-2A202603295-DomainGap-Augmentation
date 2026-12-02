@@ -1,0 +1,19 @@
+{
+  "note": "Tu thu7, lap anh that len real=2 va tang iterations=1200 de can bang ti le mien that va hoi tu sau hon.",
+  "real": 2,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.5
+  },
+  "offline": {},
+  "iterations": 1200,
+  "imgsz": 640,
+  "freeze": 10
+}

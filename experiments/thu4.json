@@ -1,0 +1,19 @@
+{
+  "note": "Tu thu1, them augmentation don gian (lat ngang, HSV, dich chuyen, thu phong) de tang kha nang bat vat nho va khac anh sang.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
